@@ -1,0 +1,152 @@
+.auth-body {
+  background: linear-gradient(135deg, #0b4f6c, #0b6b8a);
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-card {
+  background: #ffffff;
+  color: #1f2937;
+  width: 380px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.logo-circle {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+.tab-switch {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-size: 16px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.tab-btn.active {
+  color: #0b4f6c;
+  border-bottom: 2px solid #0b4f6c;
+}
+
+.form {
+  display: none;
+}
+
+.form.active {
+  display: block;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #374151;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: #0b6b8a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #094f65;
+}
+
+.small-text {
+  margin-top: 12px;
+  color: #6b7280;
+}
+
+.link {
+  color: #0b4f6c;
+  cursor: pointer;
+  font-weight: 600;
+}
+.main-body {
+  background: #f6f8fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.main-header {
+  background: #0b4f6c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #fff;
+  color: #0b4f6c;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.dashboard {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+}
+
+.camera-feed, .status-panel {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 45%;
+}
+
+.status-box {
+  background: #e9f1f6;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
